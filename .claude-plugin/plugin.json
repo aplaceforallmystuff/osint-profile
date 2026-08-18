@@ -1,0 +1,6 @@
+{
+  "name": "osint-profile",
+  "description": "Structured OSINT identity verification for inbound people, companies, and agents: WHOIS, web footprint, rendered-site capture, claims-vs-reality verdict.",
+  "version": "1.0.0",
+  "author": { "name": "Jim Christian", "email": "hello@jimchristian.net" }
+}
