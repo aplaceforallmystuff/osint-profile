@@ -17,19 +17,13 @@ Agentic tooling now lets bots slide into your repos, issues, and inboxes — and
 
 ## Install
 
-```bash
-# In Claude Code:
-/plugin marketplace add aplaceforallmystuff/marketplace
-/plugin install osint-profile@jim-christian
-```
-
-<details>
-<summary>Manual install (without the marketplace)</summary>
+This skill is distributed on its own. Clone it into your Claude Code skills directory:
 
 ```bash
 git clone https://github.com/aplaceforallmystuff/osint-profile.git ~/.claude/skills/osint-profile
 ```
-</details>
+
+Then invoke it in Claude Code by describing the task ("verify this person who DM'd me…") or by name.
 
 ## Use cases
 
