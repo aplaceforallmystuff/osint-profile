@@ -1,6 +1,21 @@
 {
   "name": "osint-profile",
+  "displayName": "OSINT Profile",
   "description": "Structured OSINT identity verification for inbound people, companies, and agents: WHOIS, web footprint, rendered-site capture, claims-vs-reality verdict.",
   "version": "1.0.0",
-  "author": { "name": "Jim Christian", "email": "hello@jimchristian.net" }
+  "author": {
+    "name": "Jim Christian",
+    "email": "hello@jimchristian.net",
+    "url": "https://jimchristian.net"
+  },
+  "homepage": "https://github.com/aplaceforallmystuff/osint-profile#readme",
+  "repository": "https://github.com/aplaceforallmystuff/osint-profile",
+  "license": "MIT",
+  "keywords": [
+    "osint",
+    "security",
+    "verification",
+    "identity",
+    "anti-fraud"
+  ]
 }
